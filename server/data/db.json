@@ -16,6 +16,23 @@
   "servicePackages": [],
   "clients": [
     {
+      "id": "cli-1797593633991",
+      "companyName": "Giovanni",
+      "contactName": "Giovanni Rossi",
+      "phone": "(42) 3522-4817",
+      "whatsapp": "(42) 99876-3150",
+      "instagram": "@giovanni.teste",
+      "email": "giovanni.teste@exemplo.com",
+      "city": "União da Vitória/PR",
+      "niche": "Teste",
+      "firstContactDate": "2026-12-18",
+      "origin": "Prospecção Ativa",
+      "notes": "Cliente de TESTE com dados aleatórios. Pode apagar.",
+      "status": "lead",
+      "createdAt": "2026-12-18T11:33:53.989Z",
+      "updatedAt": "2026-12-18T11:33:53.989Z"
+    },
+    {
       "companyName": "Caramella da Lê",
       "contactName": "",
       "phone": "",
@@ -2066,5 +2083,5 @@
     }
   ],
   "scratchpad": "",
-  "lastModified": "2026-12-18T11:05:23.408Z"
+  "lastModified": "2026-12-18T11:33:53.989Z"
 }
